@@ -1,0 +1,4 @@
+Contact: mailto:soereneckhardt@disroot.org
+Preferred-Languages: de, en
+Canonical: https://eckhardt.eu.cc/.well-known/security.txt
+Expires: 2027-12-03T23:59:59.000Z
